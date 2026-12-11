@@ -79,11 +79,6 @@ def _bind_hover(card, hover_color):
     bind_all(card)
 
 
-# ══════════════════════════════════════════════════════════════════════════════
-#  HERO  (Canvas: gradasi + teks + mockup dashboard)
-#  Semua koordinat memakai "unit desain" lalu dikali faktor DPI agar tidak
-#  bergeser di layar dengan scaling 125% / 150%.
-# ══════════════════════════════════════════════════════════════════════════════
 class HeroBanner(tk.Canvas):
     def __init__(self, master, on_login_click, on_register_click):
         super().__init__(master, height=520, highlightthickness=0, bd=0,
@@ -175,7 +170,7 @@ class HeroBanner(tk.Canvas):
         colw = d * 0.45 if show_mock else d - 2 * x0
 
         # Badge
-        badge = self._txt(x0 + 16, 74, "✦  Inventory & Stock Management PRO",
+        badge = self._txt(x0 + 16, 74, "✦  Inventory & Stock Management",
                           11, "bold", fill="white", anchor="w")
         bx1, by1, bx2, by2 = self._bb(badge)
         pill = self._rr(bx1 - 16, by1 - 8, bx2 + 16, by2 + 8, 16,
@@ -319,7 +314,7 @@ class LandingPageFrame(ctk.CTkFrame):
         ctk.CTkLabel(logo_box, text="📦", font=ctk.CTkFont(size=18)).place(
             relx=0.5, rely=0.5, anchor="center")
 
-        ctk.CTkLabel(brand_f, text="Stock Manager PRO",
+        ctk.CTkLabel(brand_f, text="Stock Manager",
                      font=ctk.CTkFont(family=FONT, size=17, weight="bold"),
                      text_color=C["accent_purple"]).pack(side="left")
 
@@ -376,7 +371,7 @@ class LandingPageFrame(ctk.CTkFrame):
         fitur = [
             ("📦", "Master Barang",  "Kelola semua item dengan mudah",
              C["tint_maroon"], C["accent_purple"]),
-            ("🔄", "Transaksi Live", "Catat masuk & keluar real-time",
+            ("🔄", "Transaksi", "Catat masuk & keluar",
              C["tint_blue"], C["accent_blue"]),
             ("⚠️", "Alert Stok",     "Notifikasi batas stok minimum",
              C["tint_amber"], C["accent_orange"]),
@@ -450,7 +445,7 @@ class LandingPageFrame(ctk.CTkFrame):
                      text_color=C["text_primary"]).pack(anchor="w", pady=(0, 12))
 
         deskripsi = (
-            "Stock Manager PRO adalah aplikasi manajemen inventaris berbasis desktop yang terintegrasi "
+            "Stock Manager adalah aplikasi manajemen inventaris berbasis desktop yang terintegrasi "
             "dengan basis data MySQL. Dirancang untuk operasional gudang dan toko skala kecil hingga menengah — "
             "mendata master barang, melacak supplier, mencatat transaksi masuk/keluar secara otomatis, "
             "serta memberikan notifikasi dini saat stok mencapai batas minimum."
@@ -522,7 +517,7 @@ class LandingPageFrame(ctk.CTkFrame):
 
         ctk.CTkLabel(
             footer,
-            text="© 2026 Stock Manager PRO  •  D4 Teknologi Rekayasa Komputer – Polines",
+            text="© 2026 Stock Manager  •  D4 Teknologi Rekayasa Komputer – Polines",
             font=ctk.CTkFont(family=FONT, size=12),
             text_color=C["text_muted"]
         ).grid(row=0, column=0)

@@ -1,4 +1,4 @@
-import tkinter as tk
+﻿import tkinter as tk
 import customtkinter as ctk
 from tkinter import messagebox
 from auth import login_user, register_user
@@ -73,7 +73,7 @@ class BrandPanel(tk.Canvas):
         pad = 44
         self._round_rect(pad, pad, pad + 38, pad + 38, 9, fill=C["accent_orange"])
         self.create_text(pad + 19, pad + 19, text="📦", font=(FONT, 15))
-        self.create_text(pad + 50, pad + 19, text="Stock Manager PRO", anchor="w",
+        self.create_text(pad + 50, pad + 19, text="Stock Manager", anchor="w",
                          fill="white", font=(FONT, 16, "bold"))
 
         size = max(24, min(38, int(w / 11)))
@@ -229,7 +229,7 @@ class LoginFrame(ctk.CTkFrame):
                                     is_pass=True)
         w.pack(fill="x", pady=(0, 22))
 
-        make_button(fields, "Masuk ke Dashboard →", self._proses_login).pack(
+        make_button(fields, "Masuk ke Dashboard", self._proses_login).pack(
             fill="x", pady=(0, 20))
 
         div_f = ctk.CTkFrame(fields, fg_color="transparent")
