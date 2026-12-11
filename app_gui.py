@@ -3,23 +3,22 @@ from landing_page import LandingPageFrame
 from auth_ui import LoginFrame, RegisterFrame
 from dashboard_ui import DashboardFrame
 
-ctk.set_appearance_mode("Dark")
+ctk.set_appearance_mode("Light")
 ctk.set_default_color_theme("blue")
 
 class MainApplication(ctk.CTk):
     def __init__(self):
         super().__init__()
 
-        self.title("Inventaris Pro System - Manajemen Stok Barang")
-        self.geometry("1180x700")
-        self.minsize(1020, 620)
+        self.title("Stock Manager PRO — Inventaris & Manajemen Stok")
+        self.geometry("1280x760")
+        self.minsize(1100, 650)
+        self.configure(fg_color="#F5F7FF")
 
         self.grid_columnconfigure(0, weight=1)
         self.grid_rowconfigure(0, weight=1)
 
         self.current_frame = None
-
-        # Algoritma Alur Awal: Langsung menampilkan Landing Page
         self.tampilkan_landing()
 
     def ganti_halaman(self, frame_baru):
